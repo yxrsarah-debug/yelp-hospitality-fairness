@@ -1,0 +1,6 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+torch  # optional: without it the clustering script falls back to PCA
+jupyter
