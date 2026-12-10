@@ -1,0 +1,69 @@
+reviews scanned:       2,130,937
+reviews flagged:       7,680  (0.36%, 3.60 per 1,000)
+
+CAVEAT: lexicon-based screen, not contextual NLP. The pattern catches
+real bias-suggesting phrases but also some idiomatic / self-referential
+false positives. Treat absolute counts skeptically; relative
+differences across cohorts/cities/zips are more robust.
+
+=== hits by category ===
+  class_code                      3,414  (1.602 per 1,000)
+  race_about_person               2,968  (1.393 per 1,000)
+  accent_language                   957  (0.449 per 1,000)
+  disability_pejorative             230  (0.108 per 1,000)
+  body_age_pejorative               193  (0.091 per 1,000)
+  religious_dress                     2  (0.001 per 1,000)
+
+=== flag rate by city ===
+        city  reviews  flagged  rate_per_1k
+Philadelphia   708558     3093     4.365204
+       Tampa   316149     1031     3.261121
+ New Orleans   504365     1631     3.233769
+   Nashville   340821     1098     3.221632
+      Tucson   261044      827     3.168048
+
+=== flag rate by city × kind ===
+        city       kind  reviews  flagged  rate_per_1k
+   Nashville      hotel    16683      133     7.972187
+   Nashville restaurant   321071      954     2.971305
+   Nashville        spa     3067       11     3.586567
+ New Orleans      hotel    33771      214     6.336798
+ New Orleans restaurant   466837     1394     2.986053
+ New Orleans        spa     3757       23     6.121906
+Philadelphia      hotel    14484      101     6.973212
+Philadelphia restaurant   684601     2925     4.272562
+Philadelphia        spa     9473       67     7.072733
+       Tampa      hotel    10094      103    10.204082
+       Tampa restaurant   301057      912     3.029327
+       Tampa        spa     4998       16     3.201281
+      Tucson      hotel    10800       82     7.592593
+      Tucson restaurant   245574      725     2.952267
+      Tucson        spa     4670       20     4.282655
+
+=== top 15 (city, zip) by flag rate (min 500 reviews) ===
+        city   zip  reviews  flagged    per_1k
+Philadelphia 19140     2227       98 44.005388
+ New Orleans 70129      595       15 25.210084
+Philadelphia 19142      683       17 24.890190
+   Nashville 37207     4469       95 21.257552
+Philadelphia 19120     2832       60 21.186441
+ New Orleans 70126     1143       22 19.247594
+Philadelphia 19124     1691       29 17.149616
+ New Orleans 70127     1141       19 16.652060
+Philadelphia 19150      857       14 16.336056
+Philadelphia 19132      813       13 15.990160
+ New Orleans 70114     1477       23 15.572106
+Philadelphia 19139     1878       28 14.909478
+Philadelphia 19144     1923       28 14.560582
+Philadelphia 19126     1569       22 14.021670
+Philadelphia 19151     1599       22 13.758599
+
+=== flagged-vs-overall star distribution ===
+  1*  overall= 10.8%   flagged= 30.2%   diff=+19.4pp
+  2*  overall=  8.2%   flagged= 10.9%   diff= +2.7pp
+  3*  overall= 11.9%   flagged= 12.9%   diff= +1.0pp
+  4*  overall= 25.0%   flagged= 21.4%   diff= -3.6pp
+  5*  overall= 44.1%   flagged= 24.6%   diff=-19.5pp
+
+=== qualitative spot-check ===
+(Review excerpts omitted from the public repo: Yelp Open Dataset terms do not allow redistributing review text. Run scripts/analysis_language_bias.py locally to reproduce.)

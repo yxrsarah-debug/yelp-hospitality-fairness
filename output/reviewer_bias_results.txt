@@ -1,0 +1,62 @@
+reviews:   2,130,934
+businesses: 17,526
+users:      739,309
+
+=== 1. Cohort means (raw, not controlled for business choice) ===
+                         n  mean_stars  pct_1star  pct_5star  median_useful  mean_useful
+cohort                                                                                  
+casual              942210        3.85     12.417     49.030            0.0        0.584
+elite               609539       3.947      3.239     35.514            1.0        2.034
+prolific_non_elite  288370       3.821      7.869     39.013            0.0        0.712
+rookie              290815       3.543     24.647     50.845            0.0        0.459
+
+=== 2. Within-business Elite vs rookie gap (controlled) ===
+businesses with reviews from BOTH cohorts: 15,548
+mean gap (elite − rookie):   +0.406 stars
+median gap:                  +0.311
+businesses where elite rated higher: 63.0%
+businesses where rookie rated higher: 33.2%
+
+by city × kind:
+                         count   mean  median
+city         kind                            
+Nashville    hotel         217  0.843   0.959
+             restaurant   2244  0.397   0.260
+             spa            59  0.370   0.303
+New Orleans  hotel         281  0.557   0.500
+             restaurant   2059  0.299   0.200
+             spa            67  0.156   0.000
+Philadelphia hotel         126  0.802   0.943
+             restaurant   5050  0.346   0.267
+             spa           122  0.205   0.187
+Tampa        hotel         155  0.980   1.000
+             restaurant   2644  0.379   0.286
+             spa            95  0.427   0.267
+Tucson       hotel         145  0.776   0.786
+             restaurant   2181  0.557   0.452
+             spa           103  0.359   0.125
+
+=== 3. Account-age effect (mean stars by reviewer tenure) ===
+           size   mean
+age_bin               
+<1yr     391869  3.721
+1yr      338523  3.793
+2-3yr    554610  3.829
+4-7yr    662845   3.89
+8-15yr   182909  3.942
+15+yr       149  4.094
+
+=== 4. Useful-vote amplification by star rating ===
+            n  mean_useful  pct_with_useful  median_useful
+stars                                                     
+1      231100          1.2           48.164            0.0
+2      174894        1.168           48.256            0.0
+3      253729        1.026           43.573            0.0
+4      532402         1.08           43.141            0.0
+5      938809        0.865           37.102            0.0
+
+1-star reviews receive ~39% more useful votes per review than 5-star reviews.
+
+=== 5. Review-volume concentration ===
+top 10 % of businesses (1,752) collect 54.7 % of all hospitality reviews
+bottom 50 % collect only 7.3 %
